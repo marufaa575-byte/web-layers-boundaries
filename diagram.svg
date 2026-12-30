@@ -1,1 +1,34 @@
 
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" font-family="Arial, sans-serif">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e0f2fe"/><stop offset="100%" stop-color="#bae6fd"/></linearGradient>
+    <linearGradient id="sea1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0284c7"/><stop offset="100%" stop-color="#0369a1"/></linearGradient>
+    <linearGradient id="sea2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0c4a6e"/><stop offset="100%" stop-color="#082f49"/></linearGradient>
+  </defs>
+  <rect x="0" y="0" width="800" height="170" fill="url(#sky)"/>
+  <rect x="0" y="170" width="800" height="220" fill="url(#sea1)"/>
+  <rect x="0" y="390" width="800" height="170" fill="url(#sea2)"/>
+  <line x1="0" y1="170" x2="800" y2="170" stroke="#ffffff" stroke-width="3" stroke-dasharray="10,6"/>
+  <line x1="0" y1="390" x2="800" y2="390" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6,6"/>
+  <polygon points="310,170 360,80 410,60 465,95 495,170" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <polygon points="240,170 310,170 495,170 555,250 515,390 275,390 225,270" fill="#dbeafe" stroke="#93c5fd" stroke-width="2"/>
+  <polygon points="275,390 515,390 455,485 385,515 325,470" fill="#1e293b" stroke="#64748b" stroke-width="2"/>
+  <text x="40" y="65" font-size="22" font-weight="bold" fill="#0f172a">Surface Web</text>
+  <text x="40" y="92" font-size="14" fill="#334155">Indexed by search engines</text>
+  <text x="40" y="112" font-size="14" fill="#334155">Standard browsers (HTTP/HTTPS)</text>
+  <text x="40" y="132" font-size="13" fill="#475569">Examples: News, Wikipedia, GitHub</text>
+  <text x="40" y="255" font-size="22" font-weight="bold" fill="#ffffff">Deep Web</text>
+  <text x="40" y="282" font-size="14" fill="#e0f2fe">Not indexed by search engines</text>
+  <text x="40" y="302" font-size="14" fill="#e0f2fe">Requires auth, login, or paywall</text>
+  <text x="40" y="322" font-size="13" fill="#bae6fd">Examples: Email, Banking, LMS</text>
+  <text x="40" y="450" font-size="22" font-weight="bold" fill="#f8fafc">Dark Web</text>
+  <text x="40" y="477" font-size="14" fill="#cbd5e1">Small subset on overlay networks</text>
+  <text x="40" y="497" font-size="14" fill="#cbd5e1">Requires Tor, I2P, or Freenet</text>
+  <text x="40" y="517" font-size="13" fill="#94a3b8">Examples: SecureDrop, Onion mirrors</text>
+  <text x="580" y="65" font-size="18" font-weight="bold" fill="#0c4a6e">Three Layers</text>
+  <text x="580" y="88" font-size="18" font-weight="bold" fill="#0c4a6e">of the Web</text>
+  <text x="580" y="114" font-size="12" fill="#475569">Tech Bangladesh 2.0 - Class 105</text>
+  <text x="402" y="142" text-anchor="middle" font-size="13" font-weight="bold" fill="#0f172a">PUBLIC</text>
+  <text x="392" y="285" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e3a8a">UNINDEXED</text>
+  <text x="392" y="450" text-anchor="middle" font-size="13" font-weight="bold" fill="#e2e8f0">OVERLAY</text>
+</svg>
